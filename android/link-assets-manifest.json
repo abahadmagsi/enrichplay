@@ -1,0 +1,41 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/Archivo_Black/ArchivoBlack-Regular.ttf",
+      "sha1": "5b6c44432da2e1330ad30153eddf98c739013b88"
+    },
+    {
+      "path": "src/assets/fonts/Archivo_Black/OFL.txt",
+      "sha1": "5c835f30129f22248b3d098214c8a4ec230ff94b"
+    },
+    {
+      "path": "src/assets/fonts/Syne/README.txt",
+      "sha1": "c8212a9d510dcd7f06bcc74090ab0b34d5cf93a0"
+    },
+    {
+      "path": "src/assets/fonts/Syne/Syne-VariableFont_wght.ttf",
+      "sha1": "726151d24af1c8bdf16b3fbc0133ec3fee69ce9e"
+    },
+    {
+      "path": "src/assets/fonts/Syne/static/Syne-Bold.ttf",
+      "sha1": "2830f4a34f1c36916b5a49bdf9bce409e123f28f"
+    },
+    {
+      "path": "src/assets/fonts/Syne/static/Syne-ExtraBold.ttf",
+      "sha1": "5cb28faab7bb8e42fe1c2cdac39f7ad13f91b275"
+    },
+    {
+      "path": "src/assets/fonts/Syne/static/Syne-Medium.ttf",
+      "sha1": "132da5831d2cb1cf0775971fb1cc8a24e48ed5a5"
+    },
+    {
+      "path": "src/assets/fonts/Syne/static/Syne-Regular.ttf",
+      "sha1": "ee7d729930a2e813f62df6205d5f0558fef66961"
+    },
+    {
+      "path": "src/assets/fonts/Syne/static/Syne-SemiBold.ttf",
+      "sha1": "d41ca670a1e7fda88747fc54a709a5cb50febb46"
+    }
+  ]
+}
